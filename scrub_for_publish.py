@@ -8,8 +8,7 @@ HERE = Path(__file__).resolve().parent
 OUT = HERE.parents[1] / "publish" / HERE.name
 PATS = [(re.compile(r"[A-Za-z]:(?:\\\\|\\|/)Users(?:\\\\|\\|/)<user>", re.I), "<HOME>"), (re.compile(r"<HOME>"), "<HOME>"),
         (re.compile(r"<user>|<user>", re.I), "<user>"), (re.compile(r"[A-Za-z]:(?:\\\\|\\|/)aixcx", re.I), "<WORK>")]
-if OUT.exists():
-    shutil.rmtree(OUT)
+# keep OUT (it holds the public repo's .git and README); files are overwritten in place
 n = 0
 for p in HERE.rglob("*"):
     if p.is_dir() or p.suffix in (".pyc",) or "__pycache__" in p.parts:

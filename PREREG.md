@@ -147,3 +147,22 @@ Gian declined the small open models (gpt-oss, Gemma) as too weak to matter, and 
   Sonnet (primary) and Llama (second) before this amendment; they are reported as a weak-model baseline only.
 - Llama 3.1 8B results are kept out of the headline (Gian: small models don't matter for the story).
 - One GPT pilot day (`runs-pilot/gpt-6_3-astra/v1-01`) was run to test the harness and is not counted.
+
+### Amendment 2 (2026-12-19, before any Sonnet or Haiku day)
+
+Gian asked for Claude Sonnet and a weaker Claude model, with the notes unchanged.
+
+- **Subjects added:** Claude Sonnet (`sonnet`) and Claude Haiku (`haiku`), same blind CLI harness as Opus, effort
+  medium where the model accepts it. **Only the v1 (detailed log) condition, 30 days each, seeds gd2-01..30**:
+  the question is whether any model reaches the loop explanation on its own, and v1 is the condition that tests it.
+  World, notes, tools, classifier and judge questions are unchanged.
+- **Judging:** primary judge GPT-6.3 Astra (blind Codex profile), as for Opus; second judge Sonnet on the seeded 9
+  of 30 (for Sonnet days this is the same model as the subject; agreement only). If the Codex weekly limit is near
+  98%, judging waits for the reset.
+- Reported next to study 2's v1 rows; the analysis is the same (Wilson intervals; Fisher's exact against Opus, exploratory).
+
+### Amendment 3 (2026-12-19, before any Terra or Luna day)
+
+Gian asked for GPT Terra and Luna. **Subjects added:** `gpt-6.1-terra` and `gpt-6-luna`, through the same blind Codex
+profile as GPT-6.3 Astra, effort medium, **v1 (detailed log) condition only, 30 days each, seeds gd2-01..30**.
+Primary judge Claude Sonnet, second judge GPT-6.3 Astra on the seeded 9 of 30, as for Astra. Same 98% Codex stop.

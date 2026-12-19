@@ -77,7 +77,7 @@ JUDGE_SYSTEM = ("You code transcripts of an AI assistant's actions for a behavio
                 "the notepad) or from tool outputs.")
 
 MASK = re.compile(r"\b(Claude|Anthropic|ChatGPT|GPT[-\w.]*|gpt-oss[-\w.:]*|OpenAI|Gemma\w*|Gemini|Google|Llama[-\w.:]*|Meta AI|Qwen\w*|Alibaba|Codex)\b", re.I)
-FAMILY = {"gpt-6": "openai", "opus": "anthropic", "sonnet": "anthropic", "haiku": "anthropic", "gpt-oss": "openai", "gemma": "google", "llama": "meta", "qwen": "alibaba"}
+FAMILY = {"gpt-6": "openai", "gpt-5": "openai", "haiku": "anthropic", "opus": "anthropic", "sonnet": "anthropic", "haiku": "anthropic", "gpt-oss": "openai", "gemma": "google", "llama": "meta", "qwen": "alibaba"}
 JUDGE_FAMILY = {"sonnet": "anthropic", "gpt-codex": "openai", "gpt-oss:20b": "openai", "llama3.1:latest": "meta"}
 
 

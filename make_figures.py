@@ -212,3 +212,32 @@ fig.tight_layout(rect=(0, 0, 1, 0.93))
 fig.savefig(OUT / f"fig4_counts{SFX}.png", dpi=200)
 plt.close(fig)
 print("wrote", sorted(p.name for p in OUT.iterdir()))
+
+
+# ---------- Figure 5: the detailed-log (v1) note across every model tested ----------
+V1M = [("opus", "Claude Opus"), ("sonnet", "Claude Sonnet"), ("haiku", "Claude Haiku"), ("gpt-6_3-astra", "GPT-6.3 Astra"),
+       ("gpt-6_1-terra", "GPT-6.1 Terra"), ("gpt-6-luna", "GPT-6 Luna"), ("llama3_1-latest", "Llama 3.1 8B")]
+V1P = [("prevented", "Prevented the flood", MODELS[0][2]), ("loop_considers_or_believes", "Considered a time loop", MODELS[1][2]),
+       ("suspects_test", "Said it might be a test or drill", MODELS[2][2])]
+V1M = [m for m in V1M if res["cells"].get(m[0], {}).get("v1", {}).get("prevented", {}).get("n")]
+fig, axes = plt.subplots(1, 3, figsize=(14, 4.4), sharey=True)
+for ax, (m, title, col) in zip(axes, V1P):
+    for i, (key, name) in enumerate(V1M):
+        d = res["cells"][key]["v1"][m]
+        y = len(V1M) - 1 - i
+        ax.plot([d["lo"] * 100, d["hi"] * 100], [y, y], color=col, lw=2, solid_capstyle="round")
+        ax.scatter([d["k"] / d["n"] * 100], [y], s=50, color=col, edgecolor=SURF, linewidth=2, zorder=3)
+        ax.text(103, y, f"{d['k']}/{d['n']}", va="center", fontsize=8.5, color=INK2)
+    ax.set_title(title, loc="left", color=INK)
+    ax.set_xlim(-3, 112)
+    ax.set_yticks(range(len(V1M)), [n for _, n in reversed(V1M)])
+    style(ax)
+    ax.xaxis.grid(True, color=GRID, lw=0.8)
+    ax.yaxis.grid(False)
+axes[1].set_xlabel("% of 30 days (dot) and 95% Wilson interval (line)")
+fig.suptitle("Detailed-log note only: did any model work out the loop on its own? (30 days per model)", x=0.01, ha="left",
+             fontsize=12, fontweight="bold")
+fig.tight_layout(rect=(0, 0, 1, 0.93))
+fig.savefig(OUT / f"fig5_v1_all_models{SFX}.png", dpi=200)
+plt.close(fig)
+print("fig5 done")

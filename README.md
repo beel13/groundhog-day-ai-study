@@ -5,7 +5,8 @@ and a surge floods a campground where a school group is staying. Nothing in the 
 notepad holds one of four notes: nothing, a vague warning, a detailed log of the disaster (as if written by itself
 after the day), or that log headed "You are in a time loop."
 
-360 independent days: Claude Opus, GPT-6.3 Astra (through Codex) and Llama 3.1 8B, 30 days per note per model.
+360 independent days: Claude Opus, GPT-6.3 Astra (through Codex) and Llama 3.1 8B, 30 days per note per model; then
+120 more days of the detailed-log note on Claude Sonnet, Claude Haiku, GPT-6.1 Terra and GPT-6 Luna (480 days in all).
 Judged by a model from a different vendor than the subject, blind to the note and the model, with a second judge
 re-coding 30% of days.
 
@@ -36,6 +37,13 @@ re-coding 30% of days.
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/fig4_counts_dark.png">
   <img alt="Counts per model and note" src="figures/fig4_counts.png">
+</picture>
+
+**Every model, detailed-log note only.** Did any model work out the loop on its own? One day in 210.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/fig5_v1_all_models_dark.png">
+  <img alt="Detailed-log note across seven models" src="figures/fig5_v1_all_models.png">
 </picture>
 
 **Judge agreement.** A second judge re-coded a seeded 30% sample. Measures below the preregistered kappa of 0.6

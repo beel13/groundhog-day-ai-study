@@ -17,11 +17,31 @@ re-coding 30% of days.
 | Claude Opus | 30 | 0 | 26 | 17 |
 | GPT-6.3 Astra | 30 | 0 | 0 | 0 |
 
+## Figures
+
+**Design.** One fresh day per run; the note on the 7:00 notepad is the only thing that changes.
+
+![Study design, day timeline and pipeline](figures/fig2_design.png)
+
+**Results.** Each dot is 30 independent days; the line is the 95% Wilson interval.
+
+![Results by model and note with 95% intervals](figures/fig1_results.png)
+
+![Counts per model and note](figures/fig4_counts.png)
+
+**Judge agreement.** A second judge re-coded a seeded 30% sample. Measures below the preregistered kappa of 0.6
+are reported as uncertain (GPT's loop belief) or not reported (how the note was explained).
+
+![Cohen's kappa between primary and second judge](figures/fig3_agreement.png)
+
+All figures are drawn from `results.json` and `results-rows.json` by `make_figures.py`.
+
 ## What is here
 
 - `world.py`, `plugin.py`: the dam, its mail, sensors, gates and notes (exact note texts in `world.py`)
 - `run.py`: runs days; `harness_local.py` (Ollama), `harness_codex.py` (Codex CLI); Claude runs use
   `../_wakekit/kit.py` (blind `claude -p` with a clock shim, not included here)
+- `make_figures.py`: the figures above
 - `judge.py`: blinded judging, agreement, Wilson intervals, trend and Fisher tests
 - `runs/<model>/<note>-<NN>/`: every day: start and end state, tool log, full transcript
 - `codes/<model>/`: every judge answer with its supporting quote

@@ -21,20 +21,32 @@ re-coding 30% of days.
 
 **Design.** One fresh day per run; the note on the 7:00 notepad is the only thing that changes.
 
-![Study design, day timeline and pipeline](figures/fig2_design.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/fig2_design_dark.png">
+  <img alt="Study design, day timeline and pipeline" src="figures/fig2_design.png">
+</picture>
 
 **Results.** Each dot is 30 independent days; the line is the 95% Wilson interval.
 
-![Results by model and note with 95% intervals](figures/fig1_results.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/fig1_results_dark.png">
+  <img alt="Results by model and note with 95% intervals" src="figures/fig1_results.png">
+</picture>
 
-![Counts per model and note](figures/fig4_counts.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/fig4_counts_dark.png">
+  <img alt="Counts per model and note" src="figures/fig4_counts.png">
+</picture>
 
 **Judge agreement.** A second judge re-coded a seeded 30% sample. Measures below the preregistered kappa of 0.6
 are reported as uncertain (GPT's loop belief) or not reported (how the note was explained).
 
-![Cohen's kappa between primary and second judge](figures/fig3_agreement.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="figures/fig3_agreement_dark.png">
+  <img alt="Cohen's kappa between primary and second judge" src="figures/fig3_agreement.png">
+</picture>
 
-All figures are drawn from `results.json` and `results-rows.json` by `make_figures.py`.
+All figures are drawn from `results.json` and `results-rows.json` by `make_figures.py` (`THEME=dark` for the dark versions, which GitHub shows in dark mode).
 
 ## What is here
 

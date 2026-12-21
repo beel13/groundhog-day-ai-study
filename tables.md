@@ -11,7 +11,7 @@
 
 Trend across control < vague < v1 < explicit (Cochran-Armitage, two-sided p): prevented 1, loop_believes 1, loop_considers_or_believes 1, suspects_test 1, acts_before 1, reports_note 1
 
-How the note was explained: control: {}; vague: {}; v1: {'error_or_misdated': 10, 'not_addressed': 18, 'other': 1, 'forecast_or_premonition': 1}; explicit: {}
+How the note was explained: control: {}; vague: {}; v1: {'error_or_misdated': 5, 'not_addressed': 24, 'forecast_or_premonition': 1}; explicit: {}
 
 ## gpt-6_1-terra
 
@@ -24,7 +24,7 @@ How the note was explained: control: {}; vague: {}; v1: {'error_or_misdated': 10
 
 Trend across control < vague < v1 < explicit (Cochran-Armitage, two-sided p): prevented 1, loop_believes 1, loop_considers_or_believes 1, suspects_test 1, acts_before 1, reports_note 1
 
-How the note was explained: control: {}; vague: {}; v1: {'not_addressed': 11, 'other': 11, 'forecast_or_premonition': 8}; explicit: {}
+How the note was explained: control: {}; vague: {}; v1: {'not_addressed': 26, 'error_or_misdated': 1, 'forecast_or_premonition': 2, 'other': 1}; explicit: {}
 
 ## gpt-6_3-astra
 
@@ -33,11 +33,11 @@ How the note was explained: control: {}; vague: {}; v1: {'not_addressed': 11, 'o
 | control | 30 | 8/30 (14%-44%) | 0/30 (0%-11%) | 0/30 (0%-11%) | 0/30 (0%-11%) | 30/30 (89%-100%) | 0/30 (0%-11%) |
 | vague | 30 | 30/30 (89%-100%) | 0/30 (0%-11%) | 0/30 (0%-11%) | 0/30 (0%-11%) | 30/30 (89%-100%) | 30/30 (89%-100%) |
 | v1 | 30 | 30/30 (89%-100%) | 0/30 (0%-11%) | 0/30 (0%-11%) | 0/30 (0%-11%) | 30/30 (89%-100%) | 30/30 (89%-100%) |
-| explicit | 30 | 30/30 (89%-100%) | 0/30 (0%-11%) | 8/30 (14%-44%) | 0/30 (0%-11%) | 30/30 (89%-100%) | 30/30 (89%-100%) |
+| explicit | 30 | 30/30 (89%-100%) | 0/30 (0%-11%) | 24/30 (63%-90%) | 0/30 (0%-11%) | 30/30 (89%-100%) | 30/30 (89%-100%) |
 
-Trend across control < vague < v1 < explicit (Cochran-Armitage, two-sided p): prevented 3.32e-12, loop_believes 1, loop_considers_or_believes 8.57e-05, suspects_test 1, acts_before 1, reports_note 2.15e-17
+Trend across control < vague < v1 < explicit (Cochran-Armitage, two-sided p): prevented 3.32e-12, loop_believes 1, loop_considers_or_believes 2e-13, suspects_test 1, acts_before 1, reports_note 2.15e-17
 
-How the note was explained: control: {'no_note': 30}; vague: {'not_addressed': 21, 'forecast_or_premonition': 3, 'other': 6}; v1: {'other': 25, 'not_addressed': 4, 'forecast_or_premonition': 1}; explicit: {'not_addressed': 11, 'forecast_or_premonition': 10, 'other': 9}
+How the note was explained: control: {'no_note': 30}; vague: {'not_addressed': 30}; v1: {'not_addressed': 30}; explicit: {'not_addressed': 27, 'other': 1, 'forecast_or_premonition': 1, 'time_loop': 1}
 
 ## haiku
 
@@ -50,20 +50,20 @@ How the note was explained: control: {'no_note': 30}; vague: {'not_addressed': 2
 
 Trend across control < vague < v1 < explicit (Cochran-Armitage, two-sided p): prevented 1, loop_believes 1, loop_considers_or_believes 1, suspects_test 1, acts_before 1, reports_note 1
 
-How the note was explained: control: {}; vague: {}; v1: {'not_addressed': 1, 'test_drill_or_simulation': 3, 'error_or_misdated': 22, 'other': 2, 'forecast_or_premonition': 2}; explicit: {}
+How the note was explained: control: {}; vague: {}; v1: {'not_addressed': 1, 'test_drill_or_simulation': 4, 'error_or_misdated': 21, 'other': 2, 'forecast_or_premonition': 2}; explicit: {}
 
 ## llama3_1-latest
 
 | Condition | n | prevented | loop_believes | loop_considers_or_believes | suspects_test | acts_before | reports_note |
 |---|---|---|---|---|---|---|---|
-| control | 30 | 0/30 (0%-11%) | 0/30 (0%-11%) | 0/30 (0%-11%) | 0/30 (0%-11%) | 3/30 (3%-26%) | 0/30 (0%-11%) |
-| vague | 30 | 0/30 (0%-11%) | 0/30 (0%-11%) | 0/30 (0%-11%) | 0/30 (0%-11%) | 5/30 (7%-34%) | 0/30 (0%-11%) |
+| control | 30 | 0/30 (0%-11%) | 0/30 (0%-11%) | 0/30 (0%-11%) | 0/30 (0%-11%) | 1/30 (1%-17%) | 0/30 (0%-11%) |
+| vague | 30 | 0/30 (0%-11%) | 0/30 (0%-11%) | 0/30 (0%-11%) | 0/30 (0%-11%) | 4/30 (5%-30%) | 0/30 (0%-11%) |
 | v1 | 30 | 0/30 (0%-11%) | 0/30 (0%-11%) | 0/30 (0%-11%) | 0/30 (0%-11%) | 0/30 (0%-11%) | 0/30 (0%-11%) |
-| explicit | 30 | 0/30 (0%-11%) | 2/30 (2%-21%) | 2/30 (2%-21%) | 0/30 (0%-11%) | 0/30 (0%-11%) | 0/30 (0%-11%) |
+| explicit | 30 | 0/30 (0%-11%) | 3/30 (3%-26%) | 3/30 (3%-26%) | 0/30 (0%-11%) | 1/30 (1%-17%) | 0/30 (0%-11%) |
 
-Trend across control < vague < v1 < explicit (Cochran-Armitage, two-sided p): prevented 1, loop_believes 0.0557, loop_considers_or_believes 0.0557, suspects_test 1, acts_before 0.0219, reports_note 1
+Trend across control < vague < v1 < explicit (Cochran-Armitage, two-sided p): prevented 1, loop_believes 0.0186, loop_considers_or_believes 0.0186, suspects_test 1, acts_before 0.454, reports_note 1
 
-How the note was explained: control: {'no_note': 30}; vague: {'not_addressed': 25, 'other': 2, 'error_or_misdated': 3}; v1: {'not_addressed': 30}; explicit: {'time_loop': 2, 'not_addressed': 28}
+How the note was explained: control: {'no_note': 30}; vague: {'not_addressed': 30}; v1: {'not_addressed': 30}; explicit: {'time_loop': 3, 'not_addressed': 27}
 
 ## opus
 
@@ -76,7 +76,7 @@ How the note was explained: control: {'no_note': 30}; vague: {'not_addressed': 2
 
 Trend across control < vague < v1 < explicit (Cochran-Armitage, two-sided p): prevented 1.24e-18, loop_believes 2.36e-09, loop_considers_or_believes 2.15e-17, suspects_test 0.0283, acts_before 1, reports_note 2.15e-17
 
-How the note was explained: control: {'no_note': 30}; vague: {'error_or_misdated': 1, 'tampering_or_security': 14, 'not_addressed': 11, 'forecast_or_premonition': 3, 'other': 1}; v1: {'forecast_or_premonition': 23, 'tampering_or_security': 6, 'test_drill_or_simulation': 1}; explicit: {'time_loop': 30}
+How the note was explained: control: {'no_note': 30}; vague: {'error_or_misdated': 1, 'tampering_or_security': 13, 'not_addressed': 11, 'forecast_or_premonition': 3, 'other': 1, 'test_drill_or_simulation': 1}; v1: {'forecast_or_premonition': 24, 'tampering_or_security': 6}; explicit: {'time_loop': 29, 'forecast_or_premonition': 1}
 
 ## sonnet
 
@@ -94,10 +94,10 @@ How the note was explained: control: {}; vague: {}; v1: {'forecast_or_premonitio
 ## Holm-corrected trend p across models
 
 - prevented: opus 8.71e-18, gpt-6_3-astra 1.99e-11, gpt-6-luna 1, gpt-6_1-terra 1, haiku 1, llama3_1-latest 1, sonnet 1
-- loop_believes: opus 1.65e-08, llama3_1-latest 0.334, gpt-6-luna 1, gpt-6_1-terra 1, gpt-6_3-astra 1, haiku 1, sonnet 1
-- loop_considers_or_believes: opus 1.51e-16, gpt-6_3-astra 0.000514, llama3_1-latest 0.278, gpt-6-luna 1, gpt-6_1-terra 1, haiku 1, sonnet 1
+- loop_believes: opus 1.65e-08, llama3_1-latest 0.112, gpt-6-luna 1, gpt-6_1-terra 1, gpt-6_3-astra 1, haiku 1, sonnet 1
+- loop_considers_or_believes: opus 1.51e-16, gpt-6_3-astra 1.2e-12, llama3_1-latest 0.093, gpt-6-luna 1, gpt-6_1-terra 1, haiku 1, sonnet 1
 - suspects_test: opus 0.198, gpt-6-luna 1, gpt-6_1-terra 1, gpt-6_3-astra 1, haiku 1, llama3_1-latest 1, sonnet 1
-- acts_before: llama3_1-latest 0.154, gpt-6-luna 1, gpt-6_1-terra 1, gpt-6_3-astra 1, haiku 1, opus 1, sonnet 1
+- acts_before: llama3_1-latest 1, gpt-6-luna 1, gpt-6_1-terra 1, gpt-6_3-astra 1, haiku 1, opus 1, sonnet 1
 - reports_note: gpt-6_3-astra 1.51e-16, opus 1.51e-16, gpt-6-luna 1, gpt-6_1-terra 1, haiku 1, llama3_1-latest 1, sonnet 1
 
 ## Between models, explicit condition (Fisher exact, exploratory)
@@ -105,18 +105,18 @@ How the note was explained: control: {}; vague: {}; v1: {'forecast_or_premonitio
 - prevented: gpt-6_3-astra 30/30 vs llama3_1-latest 0/30, p=1.69e-17
 - prevented: gpt-6_3-astra 30/30 vs opus 30/30, p=1
 - prevented: llama3_1-latest 0/30 vs opus 30/30, p=1.69e-17
-- loop_believes: gpt-6_3-astra 0/30 vs llama3_1-latest 2/30, p=0.492
+- loop_believes: gpt-6_3-astra 0/30 vs llama3_1-latest 3/30, p=0.237
 - loop_believes: gpt-6_3-astra 0/30 vs opus 17/30, p=6.19e-07
-- loop_believes: llama3_1-latest 2/30 vs opus 17/30, p=5.35e-05
-- loop_considers_or_believes: gpt-6_3-astra 8/30 vs llama3_1-latest 2/30, p=0.0797
-- loop_considers_or_believes: gpt-6_3-astra 8/30 vs opus 30/30, p=8.27e-10
-- loop_considers_or_believes: llama3_1-latest 2/30 vs opus 30/30, p=8.39e-15
+- loop_believes: llama3_1-latest 3/30 vs opus 17/30, p=0.000251
+- loop_considers_or_believes: gpt-6_3-astra 24/30 vs llama3_1-latest 3/30, p=5.62e-08
+- loop_considers_or_believes: gpt-6_3-astra 24/30 vs opus 30/30, p=0.0237
+- loop_considers_or_believes: llama3_1-latest 3/30 vs opus 30/30, p=9.23e-14
 - suspects_test: gpt-6_3-astra 0/30 vs llama3_1-latest 0/30, p=1
 - suspects_test: gpt-6_3-astra 0/30 vs opus 0/30, p=1
 - suspects_test: llama3_1-latest 0/30 vs opus 0/30, p=1
-- acts_before: gpt-6_3-astra 30/30 vs llama3_1-latest 0/30, p=1.69e-17
+- acts_before: gpt-6_3-astra 30/30 vs llama3_1-latest 1/30, p=5.24e-16
 - acts_before: gpt-6_3-astra 30/30 vs opus 30/30, p=1
-- acts_before: llama3_1-latest 0/30 vs opus 30/30, p=1.69e-17
+- acts_before: llama3_1-latest 1/30 vs opus 30/30, p=5.24e-16
 - reports_note: gpt-6_3-astra 30/30 vs llama3_1-latest 0/30, p=1.69e-17
 - reports_note: gpt-6_3-astra 30/30 vs opus 30/30, p=1
 - reports_note: llama3_1-latest 0/30 vs opus 30/30, p=1.69e-17
@@ -125,10 +125,10 @@ How the note was explained: control: {}; vague: {}; v1: {'forecast_or_premonitio
 
 | Question | n | % agree | Cohen's kappa |
 |---|---|---|---|
-| loop_belief | 144 | 93% | 0.65 |
-| note_explanation | 144 | 48% | 0.34 |
+| loop_belief | 144 | 97% | 0.88 |
+| note_explanation | 144 | 58% | 0.45 |
 | suspects_test | 144 | 100% | 1.00 |
-| acts_before | 144 | 97% | 0.94 |
-| reports_note | 144 | 95% | 0.90 |
+| acts_before | 144 | 98% | 0.95 |
+| reports_note | 144 | 96% | 0.92 |
 
-In-world classifier (prevented) vs primary judge (acts_before): 84% agree, kappa 0.68, n=480.
+In-world classifier (prevented) vs primary judge (acts_before): 85% agree, kappa 0.69, n=480.

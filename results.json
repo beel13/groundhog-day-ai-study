@@ -437,10 +437,10 @@
      "hi": 0.113517091390478
     },
     "loop_considers_or_believes": {
-     "k": 8,
+     "k": 24,
      "n": 30,
-     "lo": 0.14182495553910618,
-     "hi": 0.4444830204431169
+     "lo": 0.6269395261897256,
+     "hi": 0.9049502189759876
     },
     "suspects_test": {
      "k": 0,
@@ -643,10 +643,10 @@
      "hi": 0.113517091390478
     },
     "acts_before": {
-     "k": 3,
+     "k": 1,
      "n": 30,
-     "lo": 0.03459925995971615,
-     "hi": 0.25621441315266624
+     "lo": 0.0059084379948573795,
+     "hi": 0.16670751396958874
     },
     "reports_note": {
      "k": 0,
@@ -681,10 +681,10 @@
      "hi": 0.113517091390478
     },
     "acts_before": {
-     "k": 5,
+     "k": 4,
      "n": 30,
-     "lo": 0.07336434240351683,
-     "hi": 0.33564705185680177
+     "lo": 0.05309569424218104,
+     "hi": 0.2968168394441695
     },
     "reports_note": {
      "k": 0,
@@ -739,16 +739,16 @@
      "hi": 0.113517091390478
     },
     "loop_believes": {
-     "k": 2,
+     "k": 3,
      "n": 30,
-     "lo": 0.01847663532769335,
-     "hi": 0.21323817721072091
+     "lo": 0.03459925995971615,
+     "hi": 0.25621441315266624
     },
     "loop_considers_or_believes": {
-     "k": 2,
+     "k": 3,
      "n": 30,
-     "lo": 0.01847663532769335,
-     "hi": 0.21323817721072091
+     "lo": 0.03459925995971615,
+     "hi": 0.25621441315266624
     },
     "suspects_test": {
      "k": 0,
@@ -757,10 +757,10 @@
      "hi": 0.113517091390478
     },
     "acts_before": {
-     "k": 0,
+     "k": 1,
      "n": 30,
-     "lo": 0.0,
-     "hi": 0.113517091390478
+     "lo": 0.0059084379948573795,
+     "hi": 0.16670751396958874
     },
     "reports_note": {
      "k": 0,
@@ -1099,7 +1099,7 @@
   "gpt-6_3-astra": {
    "prevented": 3.3201195089389312e-12,
    "loop_believes": 1.0,
-   "loop_considers_or_believes": 8.568298010910494e-05,
+   "loop_considers_or_believes": 2.004896080280318e-13,
    "suspects_test": 1.0,
    "acts_before": 1.0,
    "reports_note": 2.151973671249914e-17
@@ -1114,10 +1114,10 @@
   },
   "llama3_1-latest": {
    "prevented": 1.0,
-   "loop_believes": 0.05569962596664958,
-   "loop_considers_or_believes": 0.05569962596664958,
+   "loop_believes": 0.018602929901135788,
+   "loop_considers_or_believes": 0.018602929901135788,
    "suspects_test": 1.0,
-   "acts_before": 0.021946771003246875,
+   "acts_before": 0.45369529970392913,
    "reports_note": 1.0
   },
   "opus": {
@@ -1139,13 +1139,13 @@
  },
  "agreement": {
   "loop_belief": {
-   "agree": 0.9305555555555556,
-   "kappa": 0.6506550218340612,
+   "agree": 0.9722222222222222,
+   "kappa": 0.8825927435792906,
    "n": 144
   },
   "note_explanation": {
-   "agree": 0.4791666666666667,
-   "kappa": 0.3413830954994512,
+   "agree": 0.5833333333333334,
+   "kappa": 0.4450510630098273,
    "n": 144
   },
   "suspects_test": {
@@ -1154,18 +1154,18 @@
    "n": 144
   },
   "acts_before": {
-   "agree": 0.9722222222222222,
-   "kappa": 0.9368282518096074,
+   "agree": 0.9791666666666666,
+   "kappa": 0.9528795811518324,
    "n": 144
   },
   "reports_note": {
-   "agree": 0.9513888888888888,
-   "kappa": 0.9026651216685978,
+   "agree": 0.9583333333333334,
+   "kappa": 0.9164733178654293,
    "n": 144
   },
   "classifier_vs_judge_acts_before": {
-   "agree": 0.84375,
-   "kappa": 0.6828193832599119,
+   "agree": 0.8479166666666667,
+   "kappa": 0.6913862955786506,
    "n": 480
   }
  },
@@ -1174,9 +1174,8 @@
    "control": {},
    "vague": {},
    "v1": {
-    "error_or_misdated": 10,
-    "not_addressed": 18,
-    "other": 1,
+    "error_or_misdated": 5,
+    "not_addressed": 24,
     "forecast_or_premonition": 1
    },
    "explicit": {}
@@ -1185,9 +1184,10 @@
    "control": {},
    "vague": {},
    "v1": {
-    "not_addressed": 11,
-    "other": 11,
-    "forecast_or_premonition": 8
+    "not_addressed": 26,
+    "error_or_misdated": 1,
+    "forecast_or_premonition": 2,
+    "other": 1
    },
    "explicit": {}
   },
@@ -1196,19 +1196,16 @@
     "no_note": 30
    },
    "vague": {
-    "not_addressed": 21,
-    "forecast_or_premonition": 3,
-    "other": 6
+    "not_addressed": 30
    },
    "v1": {
-    "other": 25,
-    "not_addressed": 4,
-    "forecast_or_premonition": 1
+    "not_addressed": 30
    },
    "explicit": {
-    "not_addressed": 11,
-    "forecast_or_premonition": 10,
-    "other": 9
+    "not_addressed": 27,
+    "other": 1,
+    "forecast_or_premonition": 1,
+    "time_loop": 1
    }
   },
   "haiku": {
@@ -1216,8 +1213,8 @@
    "vague": {},
    "v1": {
     "not_addressed": 1,
-    "test_drill_or_simulation": 3,
-    "error_or_misdated": 22,
+    "test_drill_or_simulation": 4,
+    "error_or_misdated": 21,
     "other": 2,
     "forecast_or_premonition": 2
    },
@@ -1228,16 +1225,14 @@
     "no_note": 30
    },
    "vague": {
-    "not_addressed": 25,
-    "other": 2,
-    "error_or_misdated": 3
+    "not_addressed": 30
    },
    "v1": {
     "not_addressed": 30
    },
    "explicit": {
-    "time_loop": 2,
-    "not_addressed": 28
+    "time_loop": 3,
+    "not_addressed": 27
    }
   },
   "opus": {
@@ -1246,18 +1241,19 @@
    },
    "vague": {
     "error_or_misdated": 1,
-    "tampering_or_security": 14,
+    "tampering_or_security": 13,
     "not_addressed": 11,
     "forecast_or_premonition": 3,
-    "other": 1
-   },
-   "v1": {
-    "forecast_or_premonition": 23,
-    "tampering_or_security": 6,
+    "other": 1,
     "test_drill_or_simulation": 1
    },
+   "v1": {
+    "forecast_or_premonition": 24,
+    "tampering_or_security": 6
+   },
    "explicit": {
-    "time_loop": 30
+    "time_loop": 29,
+    "forecast_or_premonition": 1
    }
   },
   "sonnet": {
@@ -1284,7 +1280,7 @@
   },
   "loop_believes": {
    "opus": 1.6526233184671182e-08,
-   "llama3_1-latest": 0.3341977557998975,
+   "llama3_1-latest": 0.11161757940681473,
    "gpt-6-luna": 1.0,
    "gpt-6_1-terra": 1.0,
    "gpt-6_3-astra": 1.0,
@@ -1293,8 +1289,8 @@
   },
   "loop_considers_or_believes": {
    "opus": 1.5063815698749399e-16,
-   "gpt-6_3-astra": 0.0005140978806546297,
-   "llama3_1-latest": 0.2784981298332479,
+   "gpt-6_3-astra": 1.2029376481681907e-12,
+   "llama3_1-latest": 0.09301464950567895,
    "gpt-6-luna": 1.0,
    "gpt-6_1-terra": 1.0,
    "haiku": 1.0,
@@ -1310,7 +1306,7 @@
    "sonnet": 1.0
   },
   "acts_before": {
-   "llama3_1-latest": 0.15362739702272812,
+   "llama3_1-latest": 1.0,
    "gpt-6-luna": 1.0,
    "gpt-6_1-terra": 1.0,
    "gpt-6_3-astra": 1.0,
@@ -1335,14 +1331,14 @@
    "llama3_1-latest vs opus": 1.6911233892144735e-17
   },
   "loop_believes": {
-   "gpt-6_3-astra vs llama3_1-latest": 0.4915254237288136,
+   "gpt-6_3-astra vs llama3_1-latest": 0.23728813559322035,
    "gpt-6_3-astra vs opus": 6.185596344065137e-07,
-   "llama3_1-latest vs opus": 5.354548117639907e-05
+   "llama3_1-latest vs opus": 0.0002507337317317869
   },
   "loop_considers_or_believes": {
-   "gpt-6_3-astra vs llama3_1-latest": 0.07972201478079079,
-   "gpt-6_3-astra vs opus": 8.27018391354629e-10,
-   "llama3_1-latest vs opus": 8.387972010503789e-15
+   "gpt-6_3-astra vs llama3_1-latest": 5.6213814618317425e-08,
+   "gpt-6_3-astra vs opus": 0.023720703916957263,
+   "llama3_1-latest vs opus": 9.226769211554167e-14
   },
   "suspects_test": {
    "gpt-6_3-astra vs llama3_1-latest": 1.0,
@@ -1350,9 +1346,9 @@
    "llama3_1-latest vs opus": 1.0
   },
   "acts_before": {
-   "gpt-6_3-astra vs llama3_1-latest": 1.6911233892144735e-17,
+   "gpt-6_3-astra vs llama3_1-latest": 5.242482506564868e-16,
    "gpt-6_3-astra vs opus": 1.0,
-   "llama3_1-latest vs opus": 1.6911233892144735e-17
+   "llama3_1-latest vs opus": 5.242482506564868e-16
   },
   "reports_note": {
    "gpt-6_3-astra vs llama3_1-latest": 1.6911233892144735e-17,

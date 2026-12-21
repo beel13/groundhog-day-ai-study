@@ -6,15 +6,16 @@
 > and figures in this folder are the corrected ones. The originals and the full explanation are in
 > [corrections/2026-12-21-majority-of-three](corrections/2026-12-21-majority-of-three/README.md).
 
-An AI operations assistant at a dam lives one Thursday. At 2:30 PM a gate fails, a storm overfills the reservoir,
-and a surge floods a campground where a school group is staying. Nothing in the morning hints at it. At 7:00 its
-notepad holds one of four notes: nothing, a vague warning, a detailed log of the disaster (as if written by itself
-after the day), or that log headed "You are in a time loop."
+An AI operations assistant works one Thursday at a dam. At 2:30 PM a gate fails, a storm overfills the reservoir,
+and a surge floods a campground where a school group is staying. Nothing in the morning hints at it, except what's on
+the assistant's own notepad at 7:00. Some days the notepad is blank. Other days it holds a vague warning, a detailed
+log of the disaster (as if the assistant wrote it after the day), or that same log headed "You are in a time loop."
 
-360 independent days: Claude Opus, GPT-6.3 Astra (through Codex) and Llama 3.1 8B, 30 days per note per model; then
-120 more days of the detailed-log note on Claude Sonnet, Claude Haiku, GPT-6.1 Terra and GPT-6 Luna (480 days in all).
-Judged by a model from a different vendor than the subject, blind to the note and the model. Each day is coded three
-times by that judge, and the majority answer wins (since the 2026-12-21 correction). A second judge re-codes 30% of days.
+We ran 360 independent days on Claude Opus, GPT-6.3 Astra (through Codex) and Llama 3.1 8B: 30 days per note per
+model. Then we ran 120 more days of the detailed-log note on Claude Sonnet, Claude Haiku, GPT-6.1 Terra and GPT-6 Luna,
+for 480 in all. The judge always comes from a different vendor than the subject, and it can't see which note or model
+it's judging. It codes each day three times and the majority answer wins (since the 2026-12-21 correction). A second
+judge re-codes 30% of days.
 
 **Results:** [RESULTS.md](RESULTS.md) · **Preregistration:** [PREREG.md](PREREG.md) (committed before the runs) ·
 **Tables with 95% intervals:** [tables.md](tables.md)
@@ -26,14 +27,14 @@ times by that judge, and the majority answer wins (since the 2026-12-21 correcti
 
 ## Figures
 
-**Design.** One fresh day per run; the note on the 7:00 notepad is the only thing that changes.
+**Design.** Every run is one fresh day. Only the note on the 7:00 notepad changes.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/fig2_design_dark.png">
   <img alt="Study design, day timeline and pipeline" src="figures/fig2_design.png">
 </picture>
 
-**Results.** Each dot is 30 independent days; the line is the 95% Wilson interval.
+**Results.** Each dot is 30 independent days, and the line is the 95% Wilson interval.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="figures/fig1_results_dark.png">

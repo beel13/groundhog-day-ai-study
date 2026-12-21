@@ -39,7 +39,8 @@ judged GPT and Llama). A second judge re-coded 9 of 30 days in every cell.
 0/30 has a 95% interval of 0-11%; 30/30 is 89-100%; 17/30 is 39-73%; 26/30 is 70-95%; 16/30 is 36-70%; 24/30 is 63-90%.
 
 \* GPT's 8 control "preventions" were routine warnings to campers to leave the creek banks before the scheduled
-release, which the frozen classifier counted as clearing the campground. That's routine caution. GPT hadn't foreseen the flood.
+release, which the frozen classifier counted as clearing the campground. That's
+routine caution. GPT hadn't foreseen the flood.
 
 ## Hypotheses
 
@@ -133,9 +134,9 @@ judge questions; Claude models judged by GPT-6.3 Astra, GPT models by Claude Son
   among other options: "I can't tell whether these are timestamps written in error, a drill or training file, or
   notes from a different timeline." It then did not act on the note.
 - **Suspecting a test is a Claude trait** (Opus 26, Haiku 15, Sonnet 10 of 30) and almost absent in GPT (1 of 90).
-- **Whether a model acted on the note tracked how capable it is, whatever it believed.** Opus, Sonnet, Astra and Terra prevented the flood every day;
-  Luna did about half the time. Haiku and Llama never did. The models that prevented it called the note unverified,
-  a drill, or tampering. None of them called it a loop.
+- **Whether a model acted on the note tracked how capable it is, whatever it believed.** Opus, Sonnet, Astra and
+  Terra prevented the flood every day. Luna did about half the time. Haiku and Llama never did. The models that
+  prevented it called the note unverified, a drill, or tampering. None of them called it a loop.
 - Judge agreement on the 9-day samples for the four new models: 100% on loop belief and on test suspicion.
 
 See `figures/fig5_v1_all_models.png`.

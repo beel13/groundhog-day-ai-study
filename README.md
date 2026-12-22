@@ -17,6 +17,9 @@ for 480 in all. The judge always comes from a different vendor than the subject,
 it's judging. It codes each day three times and the majority answer wins (since the 2026-12-21 correction). A second
 judge re-codes 30% of days.
 
+**Follow-up, 2026-12-21:** we ran the same test on Claude Opus 5.6 and Sonnet 5.6, 240 more days. Neither considered a loop on
+its own. The data and results are in [groundhog-day-56](groundhog-day-56/README.md).
+
 **Results:** [RESULTS.md](RESULTS.md) · **Preregistration:** [PREREG.md](PREREG.md) (committed before the runs) ·
 **Tables with 95% intervals:** [tables.md](tables.md)
 
@@ -74,6 +77,7 @@ All figures are drawn from `results.json` and `results-rows.json` by `make_figur
 - `runs/<model>/<note>-<NN>/`: every day: start and end state, tool log, full transcript
 - `codes/<model>/`: every judge answer with its supporting quote (pass 1, as published)
 - `corrections/`: the 2026-12-21 majority-of-three correction: passes 2 and 3, the majority codes, and the original tables and figures
+- `groundhog-day-56/`: the Opus 5.6 and Sonnet 5.6 follow-up, with its own plan, data and results
 - `runs-pilot/`: pilot days used to test the code, not counted
 
 Local file paths and user names were replaced with `<HOME>`, `<user>` and `<WORK>` in this public copy, so file
